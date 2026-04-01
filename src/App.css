@@ -1,0 +1,122 @@
+.app {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.canvas-container {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Control Panel */
+.control-panel {
+  width: 260px;
+  flex-shrink: 0;
+  background: #12121e;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.control-section h3 {
+  margin: 0 0 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.control-section label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 8px;
+}
+
+.control-section select {
+  background: #1a1a2e;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.control-section select:focus {
+  outline: 1px solid #00fff5;
+  border-color: #00fff5;
+}
+
+/* Range inputs */
+.control-section input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 2px;
+  margin-top: 4px;
+  outline: none;
+}
+
+.control-section input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #00fff5;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(0, 255, 245, 0.5);
+}
+
+.control-section input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: none;
+  border-radius: 50%;
+  background: #00fff5;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(0, 255, 245, 0.5);
+}
+
+/* Play/Pause button */
+.play-btn {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  background: rgba(0, 255, 245, 0.1);
+  color: #00fff5;
+  border: 1px solid rgba(0, 255, 245, 0.3);
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.play-btn:hover {
+  background: rgba(0, 255, 245, 0.2);
+}
+
+/* Checkbox */
+.checkbox-label {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 8px !important;
+}
+
+.checkbox-label input[type="checkbox"] {
+  accent-color: #00fff5;
+  width: 14px;
+  height: 14px;
+}
